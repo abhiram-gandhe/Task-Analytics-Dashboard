@@ -1,0 +1,9 @@
+.logo img {
+width: 70px; /* change this value */
+height: auto; /* keeps the image ratio */
+display: block;
+}
+body{
+    background: #0F172A;
+    color: #F8FAFC;
+}

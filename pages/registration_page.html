@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Analytics Dashboard - Registration</title>
+
+    <link rel="stylesheet" href="../css/registration_page.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Left Section -->
+        <section class="left-panel">
+
+            <img src="../assets/images/Registration_page_long.png"
+                alt="Task Analytics Dashboard Illustration">
+
+        </section>
+
+        <!-- Right Section -->
+        <section class="right-panel">
+
+            <div class="register-card">
+
+                <h1>Create Account</h1>
+
+                <p>
+                    Create your account to organize tasks, monitor productivity,
+                    and achieve your goals.
+                </p>
+
+                <form>
+
+                    <!-- Full Name -->
+                    <div class="input-group">
+                        <label for="fullname">Full Name</label>
+                        <input
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            placeholder="Enter your full name"
+                            required>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required>
+                    </div>
+
+                    <!-- Username -->
+                    <div class="input-group">
+                        <label for="username">Username</label>
+                        <input
+                            type="text"
+                            id="username"
+                            name="username"
+                            placeholder="Choose a username"
+                            required>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Create a password"
+                            required>
+                    </div>
+
+                    <!-- Confirm Password -->
+                    <div class="input-group">
+                        <label for="confirm-password">Confirm Password</label>
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            name="confirm-password"
+                            placeholder="Confirm your password"
+                            required>
+                    </div>
+
+                    <!-- Terms -->
+                    <div class="checkbox-group">
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            required>
+
+                        <label for="terms">
+                            I agree to the Terms & Conditions
+                        </label>
+                    </div>
+
+                    <!-- Register Button -->
+                    <button type="submit" class="register-btn">
+                        Create Account
+                    </button>
+
+                </form>
+
+                <div class="divider">
+                    <span>OR</span>
+                </div>
+
+                <button class="google-btn">
+                    Continue with Google
+                </button>
+
+                <p class="login-link">
+                    Already have an account?
+                    <a href="login_page.html">Login</a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

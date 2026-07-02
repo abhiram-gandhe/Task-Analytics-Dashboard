@@ -1,0 +1,264 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#020617,#0f172a,#111827);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:30px;
+}
+
+.login-section{
+    width:100%;
+    max-width:450px;
+}
+
+.login-card{
+    background:rgba(30,41,59,.95);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:22px;
+    padding:45px;
+    backdrop-filter:blur(10px);
+    box-shadow:0 25px 60px rgba(0,0,0,.5);
+    transition:.35s ease;
+}
+
+.login-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 35px 70px rgba(16,185,129,.15);
+}
+
+.login-card h1{
+    color:#ffffff;
+    font-size:34px;
+    font-weight:700;
+    text-align:center;
+    margin-bottom:12px;
+}
+
+.login-card p{
+    color:#94a3b8;
+    text-align:center;
+    font-size:15px;
+    line-height:1.7;
+    margin-bottom:35px;
+}
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:20px;
+}
+
+.input-group label{
+    color:#f8fafc;
+    margin-bottom:8px;
+    font-size:15px;
+    font-weight:500;
+}
+
+.input-group input{
+    width:100%;
+    padding:15px;
+    background:#334155;
+    border:2px solid transparent;
+    border-radius:12px;
+    color:#ffffff;
+    font-size:15px;
+    outline:none;
+    transition:.3s ease;
+}
+
+.input-group input::placeholder{
+    color:#94a3b8;
+}
+
+.input-group input:hover{
+    background:#3b475c;
+}
+
+.input-group input:focus{
+    background:#3b475c;
+    border-color:#10b981;
+    box-shadow:0 0 0 4px rgba(16,185,129,.15);
+}
+
+.checkbox-group{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:18px;
+    color:#e2e8f0;
+    font-size:14px;
+}
+
+.checkbox-group input{
+    accent-color:#10b981;
+    cursor:pointer;
+}
+
+.checkbox-group label{
+    cursor:pointer;
+}
+
+.forgot-password{
+    text-align:right;
+    margin-bottom:24px;
+}
+
+.forgot-password a{
+    color:#10b981;
+    text-decoration:none;
+    font-size:14px;
+    transition:.3s;
+}
+
+.forgot-password a:hover{
+    color:#34d399;
+    text-decoration:underline;
+}
+
+.login-btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#10b981;
+    color:#ffffff;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s ease;
+}
+
+.login-btn:hover{
+    background:#059669;
+    transform:translateY(-3px);
+    box-shadow:0 15px 30px rgba(16,185,129,.35);
+}
+
+.login-btn:active{
+    transform:scale(.98);
+}
+
+.divider{
+    display:flex;
+    align-items:center;
+    margin:30px 0;
+}
+
+.divider::before,
+.divider::after{
+    content:"";
+    flex:1;
+    height:1px;
+    background:#475569;
+}
+
+.divider span{
+    color:#94a3b8;
+    margin:0 15px;
+    font-size:14px;
+    font-weight:500;
+    letter-spacing:1px;
+}
+
+.google-login{
+    width:100%;
+    padding:14px 18px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+
+    background:#1f2937;
+    border:1px solid #475569;
+    border-radius:12px;
+
+    color:#ffffff;
+    font-size:15px;
+    font-weight:500;
+
+    cursor:pointer;
+    transition:all .3s ease;
+}
+
+.google-login img{
+    width:22px;
+    height:22px;
+}
+
+.google-login:hover{
+    background:#334155;
+    border-color:#10b981;
+    transform:translateY(-2px);
+    box-shadow:0 12px 25px rgba(16,185,129,.15);
+}
+
+.google-login:active{
+    transform:scale(.98);
+}
+
+.google-login:focus{
+    outline:none;
+    border-color:#10b981;
+    box-shadow:0 0 0 4px rgba(16,185,129,.18);
+}
+
+
+.register-link{
+    text-align:center;
+    margin-top:30px;
+    color:#94a3b8;
+    font-size:15px;
+}
+
+.register-link a{
+    color:#10b981;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.register-link a:hover{
+    color:#34d399;
+    text-decoration:underline;
+}
+
+@media(max-width:768px){
+
+    body{
+        padding:20px;
+    }
+
+    .login-section{
+        max-width:100%;
+    }
+
+    .login-card{
+        padding:32px 24px;
+        border-radius:18px;
+    }
+
+    .login-card h1{
+        font-size:28px;
+    }
+
+    .login-card p{
+        font-size:14px;
+    }
+
+    .input-group input,
+    .login-btn,
+    .google-login{
+        padding:14px;
+    }
+}
